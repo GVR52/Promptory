@@ -1,0 +1,13 @@
+{
+  "name": "promptory",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "postinstall": "node build.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "razorpay": "^2.9.4"
+  }
+}
